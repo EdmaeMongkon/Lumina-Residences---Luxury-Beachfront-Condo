@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="th" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ESTATE LUXE ค้นพบคอนโดมิเนียมสุดหรู บ้านเดี่ยว Pool Villa และที่ดินทำเลทองระดับพรีเมียมในประเทศไทย พร้อมคำนวณวงเงินกู้ซื้ออสังหาฯ และรับสิทธิพิเศษมากมาย">
+  <meta name="keywords" content="ขายคอนโด, บ้านหรู, ที่ดินเปล่า, อสังหาริมทรัพย์, วิลล่าภูเก็ต, คอนโดสุขุมวิท">
+  <meta name="author" content="EdmaeMongkon">
+  
+  <title>ESTATE LUXE | คอนโดมิเนียม บ้านเดี่ยวหรู และที่ดินระดับพรีเมียม</title>
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Premium Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header class="navbar" id="site-header">
+    <div class="container">
+      <a href="#" class="logo" id="nav-logo">
+        <i class="fas fa-gem"></i>
+        <span>ESTATE LUXE</span>
+      </a>
+      
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="#properties" class="nav-link" id="link-properties">ค้นหาอสังหาฯ</a>
+        <a href="#calculator" class="nav-link" id="link-calculator">คำนวณเงินกู้</a>
+        <a href="#contact" class="nav-link" id="link-contact">ติดต่อเรา</a>
+      </nav>
+      
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle-btn" aria-label="Toggle Dark/Light Mode">
+          <i class="fas fa-moon"></i>
+        </button>
+        <a href="#contact" class="btn-primary" id="btn-nav-contact">ลงทะเบียนรับข้อมูล</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Banner and Search Filter Section -->
+  <main id="main-content">
+    <section class="hero" id="hero-section">
+      <div class="container">
+        <div class="hero-content">
+          <div class="badge-luxury" id="luxury-badge">
+            <i class="fas fa-crown"></i> Exclusive Real Estate Portfolio
+          </div>
+          <h1 class="hero-title" id="hero-main-title">
+            ค้นหาที่อยู่อาศัยและที่ดิน<br><span>ระดับมาสเตอร์พีซ</span>
+          </h1>
+          <p class="hero-subtitle" id="hero-sub">
+            ESTATE LUXE รวบรวมคอนโดมิเนียมหรู บ้านพักตากอากาศ Pool Villa ระดับไฮเอนด์ และที่ดินเปล่าทำเลทองที่ดีที่สุด ทั่วประเทศไทย
+          </p>
+        </div>
+        
+        <!-- Advanced Glassmorphism Filter Panel -->
+        <div class="search-container" id="search-filter-panel">
+          <div class="search-tabs" id="purpose-tabs">
+            <button class="search-tab active" data-purpose="all" id="tab-purpose-all">อสังหาฯ ทั้งหมด</button>
+            <button class="search-tab" data-purpose="sale" id="tab-purpose-sale">สำหรับขาย</button>
+            <button class="search-tab" data-purpose="rent" id="tab-purpose-rent">สำหรับเช่า</button>
+          </div>
+          
+          <form class="search-grid" id="search-form">
+            <div class="search-group">
+              <label for="search-location">ทำเลที่ตั้ง</label>
+              <select class="search-field" id="search-location">
+                <option value="all">ทุกทำเล</option>
+                <option value="Bangkok">กรุงเทพมหานคร</option>
+                <option value="Phuket">ภูเก็ต</option>
+                <option value="Chiang Mai">เชียงใหม่</option>
+                <option value="Pattaya">พัทยา</option>
+                <option value="Samui">เกาะสมุย</option>
+              </select>
+            </div>
+            
+            <div class="search-group">
+              <label for="search-price">ช่วงราคา</label>
+              <select class="search-field" id="search-price">
+                <option value="all">ทุกช่วงราคา</option>
+                <option value="0-20000000">ต่ำกว่า 20 ล้านบาท</option>
+                <option value="20000000-50000000">20 - 50 ล้านบาท</option>
+                <option value="50000000-100000000">50 - 100 ล้านบาท</option>
+                <option value="100000000">100 ล้านบาทขึ้นไป</option>
+              </select>
+            </div>
+            
+            <div class="search-group">
+              <label for="search-type">ประเภทอสังหาฯ</label>
+              <select class="search-field" id="search-type">
+                <option value="all">ทุกประเภท</option>
+                <option value="condo">คอนโดมิเนียม</option>
+                <option value="house">บ้านเดี่ยว / วิลล่า</option>
+                <option value="land">ที่ดินเปล่า</option>
+              </select>
+            </div>
+            
+            <button type="submit" class="search-btn" id="btn-search-submit">
+              <i class="fas fa-search"></i> ค้นหา
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Property Listings Section -->
+    <section class="section" id="properties">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-title-wrap">
+            <span class="section-subtitle">Exclusive Listings</span>
+            <h2 class="section-title">อสังหาริมทรัพย์แนะนำ</h2>
+          </div>
+          
+          <div class="filter-menu" id="category-filter-menu" role="tablist">
+            <button class="filter-btn active" data-type="all" role="tab" aria-selected="true" id="btn-filter-all">ทั้งหมด</button>
+            <button class="filter-btn" data-type="condo" role="tab" aria-selected="false" id="btn-filter-condos">คอนโดมิเนียม</button>
+            <button class="filter-btn" data-type="house" role="tab" aria-selected="false" id="btn-filter-houses">บ้านเดี่ยว / วิลล่า</button>
+            <button class="filter-btn" data-type="land" role="tab" aria-selected="false" id="btn-filter-lands">ที่ดินเปล่า</button>
+          </div>
+        </div>
+        
+        <!-- Dynamic Listings Grid -->
+        <div class="properties-grid" id="properties-grid-container">
+          <!-- Property cards will render dynamically here using app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Mortgage Calculator Section -->
+    <section class="section section-bg" id="calculator">
+      <div class="container">
+        <div class="section-header" style="justify-content: center; text-align: center; margin-bottom: 60px;">
+          <div class="section-title-wrap" style="max-width: 700px;">
+            <span class="section-subtitle">Financial Tools</span>
+            <h2 class="section-title">เครื่องคำนวณสินเชื่อบ้านและอสังหาฯ</h2>
+            <p style="color: var(--text-secondary); margin-top: 16px;">วางแผนการเงินซื้ออสังหาริมทรัพย์หรือง่ายๆ ด้วยเครื่องมือประเมินยอดชำระรายเดือนอัจฉริยะ</p>
+          </div>
+        </div>
+        
+        <div class="calculator-wrap" id="mortgage-calculator-box">
+          <!-- Sliders Inputs -->
+          <div class="calc-inputs">
+            <h3 class="calc-title">ระบุรายละเอียดการกู้</h3>
+            
+            <div class="slider-group">
+              <div class="slider-header">
+                <span class="slider-label">ราคาอสังหาริมทรัพย์</span>
+                <span class="slider-val" id="val-price">0 บาท</span>
+              </div>
+              <input type="range" class="input-slider" id="calc-price" min="5000000" max="150000000" step="1000000" value="45000000">
+            </div>
+            
+            <div class="slider-group">
+              <div class="slider-header">
+                <span class="slider-label">เงินดาวน์</span>
+                <span class="slider-val" id="val-down">0 บาท</span>
+              </div>
+              <input type="range" class="input-slider" id="calc-down" min="0" max="30000000" step="500000" value="9000000">
+            </div>
+            
+            <div class="slider-group">
+              <div class="slider-header">
+                <span class="slider-label">อัตราดอกเบี้ยเฉลี่ย (ต่อปี)</span>
+                <span class="slider-val" id="val-rate">0%</span>
+              </div>
+              <input type="range" class="input-slider" id="calc-rate" min="1" max="10" step="0.1" value="4.5">
+            </div>
+            
+            <div class="slider-group">
+              <div class="slider-header">
+                <span class="slider-label">ระยะเวลาการกู้</span>
+                <span class="slider-val" id="val-term">0 ปี</span>
+              </div>
+              <input type="range" class="input-slider" id="calc-term" min="5" max="30" step="1" value="20">
+            </div>
+          </div>
+          
+          <!-- Outputs Display -->
+          <div class="calc-outputs">
+            <div class="calc-output-item">
+              <div class="calc-output-label">ยอดผ่อนชำระรายเดือนประมาณ</div>
+              <div class="calc-output-val" id="calc-monthly-payment">0 บาท</div>
+            </div>
+            <p class="calc-desc">
+              *การคำนวณข้างต้นเป็นเพียงข้อมูลการประเมินเบื้องต้นโดยอัตราดอกเบี้ยคงที่ ทั้งนี้เงื่อนไขและหลักเกณฑ์การกู้ซื้อบ้านหรืออสังหาฯ ขึ้นอยู่กับนโยบายของสถาบันการเงินแต่ละแห่ง
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Luxury Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-section-wrap">
+          <!-- Text and Contact details -->
+          <div class="contact-info">
+            <span class="contact-badge">Exclusive Services</span>
+            <h2 class="contact-title" id="contact-title-header">ติดต่อเพื่อรับคำปรึกษาพิเศษ</h2>
+            <p class="contact-desc">
+              ลงทะเบียนเพื่อขอรับเอกสารโครงการ นัดหมายเข้าชมสถานที่จริง หรือพูดคุยกับผู้เชี่ยวชาญด้านอสังหาริมทรัพย์ระดับ VIP ของเราโดยตรงเพื่อรับข้อเสนอและยูนิตที่ดีที่สุด
+            </p>
+            
+            <div class="contact-details">
+              <div class="contact-item">
+                <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+                <div class="contact-text">
+                  <h4>โทรศัพท์สายด่วน</h4>
+                  <p>02-123-4567</p>
+                </div>
+              </div>
+              
+              <div class="contact-item">
+                <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                <div class="contact-text">
+                  <h4>อีเมลสนับสนุน</h4>
+                  <p>exclusive@estateluxe.com</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Form Card -->
+          <div class="contact-form-card" id="contact-form-wrapper">
+            <form id="lead-contact-form">
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="form-name">ชื่อ - นามสกุล</label>
+                  <input type="text" class="form-input" id="form-name" placeholder="คุณสมชาย ใจดี" required>
+                </div>
+                <div class="form-group">
+                  <label for="form-phone">เบอร์โทรศัพท์</label>
+                  <input type="tel" class="form-input" id="form-phone" placeholder="081-234-5678" required>
+                </div>
+                <div class="form-group form-group-full">
+                  <label for="form-email">อีเมล</label>
+                  <input type="email" class="form-input" id="form-email" placeholder="example@estateluxe.com" required>
+                </div>
+                <div class="form-group form-group-full">
+                  <label for="form-message">ข้อความเพิ่มเติมที่คุณสนใจ</label>
+                  <textarea class="form-input" id="form-message" placeholder="ระบุโครงการ อสังหาริมทรัพย์ หรือทำเลที่คุณต้องการ..."></textarea>
+                </div>
+              </div>
+              
+              <button type="submit" class="form-btn" id="btn-form-send">
+                <i class="fas fa-paper-plane"></i> ส่งข้อมูลลงทะเบียน
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Premium Footer -->
+  <footer class="footer" id="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="logo footer-logo">
+            <i class="fas fa-gem"></i>
+            <span>ESTATE LUXE</span>
+          </div>
+          <p class="footer-desc">
+            เราส่งมอบอสังหาริมทรัพย์ระดับพรีเมียม ด้วยความใส่ใจและบริการที่ยอดเยี่ยมที่สุด เพื่อให้บ้านในฝันของคุณเป็นจริง
+          </p>
+          <div class="footer-socials">
+            <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-link" aria-label="Line"><i class="fab fa-line"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-col">
+          <h3>เมนูด่วน</h3>
+          <div class="footer-links">
+            <a href="#properties" class="footer-link">ค้นหาอสังหาฯ</a>
+            <a href="#calculator" class="footer-link">คำนวณเงินกู้</a>
+            <a href="#contact" class="footer-link">ติดต่อลงทะเบียน</a>
+          </div>
+        </div>
+        
+        <div class="footer-col">
+          <h3>ประเภทบริการ</h3>
+          <div class="footer-links">
+            <a href="#properties" class="footer-link">คอนโดมิเนียมหรู</a>
+            <a href="#properties" class="footer-link">บ้านเดี่ยว & วิลล่า</a>
+            <a href="#properties" class="footer-link">ที่ดินเปล่าทำเลทอง</a>
+          </div>
+        </div>
+        
+        <div class="footer-col">
+          <h3>รับจดหมายข่าว</h3>
+          <p class="footer-desc" style="font-size: 0.85rem; margin-bottom: 16px;">
+            สมัครเพื่อติดตามยูนิตราคาพิเศษและโครงการใหม่ๆ ก่อนใคร
+          </p>
+          <form class="newsletter-form" id="newsletter-form">
+            <input type="email" class="newsletter-input" placeholder="ใส่อีเมลของคุณ..." required aria-label="Email address for newsletter">
+            <button type="submit" class="newsletter-btn" id="btn-newsletter-submit" aria-label="Subscribe">
+              <i class="fas fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2026 ESTATE LUXE. All Rights Reserved. Designed by EdmaeMongkon Portfolio.</p>
+        <div class="footer-bottom-links">
+          <a href="#">ข้อตกลงและเงื่อนไข</a>
+          <a href="#">นโยบายความเป็นส่วนตัว</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Glassmorphism Interactive Modal Details Overlay -->
+  <div class="modal-overlay" id="property-detail-modal" aria-hidden="true" role="dialog">
+    <!-- Modal content renders dynamically inside app.js -->
+  </div>
+
+  <!-- Notification Toast Container -->
+  <div class="toast-container" id="toast-alerts-holder">
+    <!-- Toasts are dynamically appended here in app.js -->
+  </div>
+
+  <!-- Custom Script Files -->
+  <script src="app.js"></script>
+</body>
+</html>

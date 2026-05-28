@@ -1,0 +1,18 @@
+# Ignore everything by default to keep the home folder repository clean
+*
+
+# Allow the gitignore itself
+!.gitignore
+
+# Allow portfolio website files
+!index.html
+!style.css
+!app.js
+
+# Allow assets folder
+!assets/
+!assets/**
+
+# Allow Gemini settings and rules
+!.gemini/
+!.gemini/**
